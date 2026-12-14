@@ -167,6 +167,7 @@ Specialists for a single network.
 | [Taplio](https://taplio.com) | LinkedIn | AI post ideas, scheduling and LinkedIn analytics. |
 | [TweetDeck / X Pro](https://pro.x.com) | X (Twitter) | Real-time column view and native scheduling. |
 | [YouTube Studio](https://studio.youtube.com) | YouTube | Native uploads, scheduling and analytics. |
+| [Lead Scorer](https://lead-scorer.com/docs/mcp) | LinkedIn-led B2B teams | Drafts and schedules approved LinkedIn posts from an AI agent via MCP. |
 
 ## 🧠 Open Source & Self-Hosted
 
